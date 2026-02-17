@@ -1,0 +1,20 @@
+# Java build files
+target/
+*.class
+
+# IDE files
+.vscode/
+*.iml
+.idea/
+
+# Logs
+*.log
+
+# Drivers
+drivers/
+chromedriver.exe
+geckodriver.exe
+
+# OS files
+.DS_Store
+Thumbs.db
